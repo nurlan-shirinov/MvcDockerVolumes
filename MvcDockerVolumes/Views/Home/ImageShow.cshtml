@@ -1,0 +1,16 @@
+﻿@model IEnumerable<string>
+
+@foreach(var item in Model)
+{
+    <div style="float:left; margin:10px; text-align:center; border:1px solid red; width:140px; padding:5px">
+        <img  src="@Url.Content("~/images/"+item)" style="width:120px; height:120px; display:block; margin:0 auto"/>
+        <span style="display:block; font-size:12px; margin-top:5px;">@item</span>
+    </div>
+}
+
+<div style="clear:both;"></div>
+
+<form method="post" asp-action="ImageShow">
+    <input type="text" name="name"/>
+    <input type="submit" value="Delete"/>
+</form>
